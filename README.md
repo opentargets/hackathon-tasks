@@ -8,13 +8,11 @@ Welcome to the Open Targets Hackathon! This repository is the central hub for tr
 
 ### 1. Find Your Project
 - [View All Projects](../../issues?q=is%3Aissue+is%3Aopen+issue%3Aepic)
-- [Project Board](../../projects/1)
+- [Project Board](https://github.com/orgs/opentargets/projects/43)
 
 ### 2. Create Issues
 - [New Epic](../../issues/new?template=epic-template.md)
 - [New Sub-Task](../../issues/new?template=subtask-template.md)
-- [Report Bug](../../issues/new?template=bug-template.md)
-- [Request Help](../../issues/new?template=help-needed-template.md)
 
 ### 3. Track Progress
 Move your issues through the board:
@@ -37,20 +35,21 @@ Move your issues through the board:
 - 🌐 [Open Targets Platform](https://platform.opentargets.org/)
 - 📖 [Documentation](https://platform-docs.opentargets.org/)
 - 🔍 [GraphQL API](https://api.platform.opentargets.org/api/v4/graphql/browser)
-- 📘 [Hackathon Manual](./MANUAL.md)
+- 📘 [Hackathon Manual](https://docs.google.com/document/d/1W5tCJZQ_ka7WUJzPQe5xcxtPOtuiPMyn9a64yq1Dc5w/edit?usp=sharing)
 
 ---
 
 ## 🆘 Support
 
 **Need Help?**
-- Use the [Help Needed template](../../issues/new?template=help-needed-template.md)
-- Post in Slack: `#hackathon`
+- Post in Discord: `#hackathon`
 - Tag mentors in your issue
 
-**Organizers:**
-- [Name] - @username - email@example.com
-- [Name] - @username - email@example.com
+**Hackathon committee:**
+- Helena Cornu - @hcornu - email@example.com
+- Annalisa Buniello - @buniello
+- Szymon Szyszkowski - @project-defiant
+- Carlos Cruz - @carcruz
 
 ---
 
