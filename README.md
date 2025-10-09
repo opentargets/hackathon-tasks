@@ -7,7 +7,7 @@ Welcome to the Open Targets Hackathon! This repository is the central hub for tr
 ## 🚀 Quick Start
 
 ### 1. Find Your Project
-- [View All Projects](../../issues?q=is%3Aissue+is%3Aopen+label%3Aepic)
+- [View All Projects](../../issues?q=is%3Aissue+is%3Aopen+issue%3Aepic)
 - [Project Board](../../projects/1)
 
 ### 2. Create Issues
