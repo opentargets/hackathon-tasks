@@ -46,10 +46,10 @@ Move your issues through the board:
 - Tag mentors in your issue
 
 **Hackathon committee:**
-- Helena Cornu - @hcornu - email@example.com
-- Annalisa Buniello - @buniello
-- Szymon Szyszkowski - @project-defiant
-- Carlos Cruz - @carcruz
+- Helena Cornu - @hcornu - hcornu@ebi.ac.uk
+- Annalisa Buniello - @buniello - buniello@ebi.ac.uk
+- Szymon Szyszkowski - @project-defiant - ss60@sanger.ac.uk
+- Carlos Cruz - @carcruz - carlos_cruz@ebi.ac.uk
 
 ---
 
