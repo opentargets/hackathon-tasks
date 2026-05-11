@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Not actively maintained.** This repository was developed as part of the [2025 Open Targets Hackathon](https://www.opentargets.org/hackathon) and is not under active maintenance.
+
 # Open Targets Hackathon 2025
 
 Welcome to the Open Targets Hackathon! This repository is the central hub for tracking all hackathon projects.
